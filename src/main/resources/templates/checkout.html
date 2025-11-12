@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <title>Resumo do Pedido</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Resumo do Pedido</h1>
+  </header>
+  <main>
+    <ul>
+      <li th:each="p : ${lista}">
+        <strong th:text="${p.nome}">Produto</strong> - R$<span th:text="${p.preco}">0.00</span>
+      </li>
+    </ul>
+
+    <p>Frete: R$<span th:text="${frete}">0.00</span></p>
+    <h3>Total: R$<span th:text="${total}">0.00</span></h3>
+
+    <a th:href="${link}" target="_blank" class="btn">Enviar no WhatsApp</a>
+    <a href="/" class="btn alt">Voltar</a>
+  </main>
+</body>
+</html>

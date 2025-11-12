@@ -1,0 +1,8 @@
+com\deepsurvey\controller\AdminController.class
+com\deepsurvey\repository\ProdutoRepository.class
+com\deepsurvey\DeepsurveyApplication.class
+com\deepsurvey\repository\SettingRepository.class
+com\deepsurvey\model\Produto.class
+com\deepsurvey\DataLoader.class
+com\deepsurvey\controller\LojaController.class
+com\deepsurvey\model\Setting.class
